@@ -1,2 +1,5 @@
 # Git-series01
-series 01 of git execises
+
+Series 01 of git exercises
+
+
