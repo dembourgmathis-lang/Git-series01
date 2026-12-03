@@ -1,0 +1,35 @@
+---
+title: "Git-series01"
+author: "Mathis DEMBOURG"
+format: 
+  html:
+    embed-resources: true
+---
+
+# Load libraries
+
+```{r}
+#| message: False #|
+library(tidyverse)
+
+```
+
+
+# Load the data
+
+```{r load the data}
+perf.data = read.csv("data/PrePost (1).csv", stringsAsFactors = T)
+perf.data$time <- factor(perf.data$time, levels = rev(levels(perf.data$time)))
+```
+
+
+# Create a boxplot
+
+```{r}
+ggplot(perf.data, aes(x = time, y = perf)) + 
+  geom_boxplot()
+```
+
+
+
+
